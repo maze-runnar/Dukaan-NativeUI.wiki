@@ -28,7 +28,8 @@ Having knowledge of system architecture is a plus. We the group of mentors will 
 
  -------------------
 
-**2. Adding google map (or any other) for live geolocation, in https://github.com/maze-runnar/Dukaan-NativeUI/. Adding chat System for chat between customer and shopkeeper, integrating rocket chat (or other) services.  **
+**2. Adding google map (or any other) for live geolocation, in https://github.com/maze-runnar/Dukaan-NativeUI/. Adding chat System for chat between customer and shopkeeper, integrating rocket chat (or other) services.**
+
 
 #### skills required/preferred 
 

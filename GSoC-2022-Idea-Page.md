@@ -4,12 +4,12 @@
 ## description of the project
 
 We are determined to give rural area users the best shop experience. We will bring complete shop experience on mobile, it will reduce time for searching various items on big occasions drastically. And also see if there are items available there nearest shop on best price in any category, with amount they need. 
+In the project you will be using `React Native/Android for UI, and Flask/Postgres for backend`.
 
 ## Ideas  
+ Ideas for project are - 
 
-#### In this project you will be using `React Native/Android for UI, and Flask/Postgres for backend`. Ideas for project are - 
-
-1. Implementing https://github.com/maze-runnar/Dukaan-NativeUI/ completely in react-native. Designing UI and implementing it. Ideas to improve UI, making it fast and complete.
+**1. Implementing https://github.com/maze-runnar/Dukaan-NativeUI/ completely in react-native. Designing UI and implementing it. Ideas to improve UI, making it fast and complete.**
 
 #### skills required/preferred 
 
@@ -28,7 +28,7 @@ Having knowledge of system architecture is a plus. We the group of mentors will 
 
  -------------------
 
-2. Adding google map (or any other) for live geolocation, in https://github.com/maze-runnar/Dukaan-NativeUI/. Adding chat System for chat between customer and shopkeeper, integrating rocket chat (or other) services.  
+**2. Adding google map (or any other) for live geolocation, in https://github.com/maze-runnar/Dukaan-NativeUI/. Adding chat System for chat between customer and shopkeeper, integrating rocket chat (or other) services.  **
 
 #### skills required/preferred 
 
@@ -47,7 +47,7 @@ Having knowledge of system architecture is a plus. We the group of mentors will 
 
 --------------
 
-3. Making backend scalable, fast and implementing caching, unit tests, and creating APIs for the same. https://github.com/maze-runnar/Dukaan.
+**3. Making backend scalable, fast and implementing caching, unit tests, and creating APIs for the same. https://github.com/maze-runnar/Dukaan.**
 
 #### skills required/preferred 
 
